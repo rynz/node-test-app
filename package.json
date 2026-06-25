@@ -13,7 +13,7 @@
     "validate": "npm run lint && npm run test"
   },
   "devDependencies": {
-    "eslint": "^6.6.0",
+    "eslint": "^10.5.0",
     "eslint-config-prettier": "^6.5.0",
     "jest": "^24.9.0",
     "prettier": "^1.19.1"
